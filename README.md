@@ -14,7 +14,7 @@ Pyxel 3.0 の 3D API（`pyxel.cube`）を使い、ブラックホール（事象
 You can run it directly in a browser via Pyxel Web Launcher:  
 Pyxel Web Launcher からブラウザ上でそのまま実行できます：
 
-- https://kitao.github.io/pyxel/wasm/launcher/?play=Warfarin5mg.pyxel_blackhole.blackhole
+- https://kitao.dev/pyxel/launcher/?play=Warfarin5mg.pyxel_blackhole.blackhole
 
 ---
 
