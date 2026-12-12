@@ -2,9 +2,9 @@
 ブラックホール・ビジュアライザー — 3パレット定義モジュール
 
 以下の3パターンをキーボード（1/2/3 または P/SPACE）でリアルタイムに切り替えられます：
-  1. Pyxel 標準パレット      : Pyxel デフォルト16色を一切変更せずレトロに表現
+  1. ガルガンチュア          : ホワイト基調〜シャンパン＆スレート系の16色
   2. Gemini オススメパレット : 現代天体観測＋相対論的黒体放射を意識した灼熱シネマティック16色
-  3. ガルガンチュア          : ホワイト基調〜シャンパン＆スレート系の16色
+  3. Pyxel 標準パレット      : Pyxel デフォルト16色を一切変更せずレトロに表現
 """
 
 from __future__ import annotations
@@ -79,19 +79,19 @@ GARGANTUA_COLORS: list[int] = [
 #   nebula_cols: 天の川沿いの微かな星雲ダスト点描に使う最暗色群
 PALETTES: list[dict] = [
     {
-        "id": "pyxel_std",
+        "id": "gargantua",
         "key_label": "1",
-        "name": "PYXEL STANDARD",
-        "colors": PYXEL_STD_COLORS,
-        "disk_ramp": [0, 1, 2, 4, 4, 9, 10, 15, 7],
-        "cool_ramp": [0, 4, 9, 15, 15, 7],
-        "photon_inner": 13,
-        "photon_outer": 7,
-        "particle_hot": [4, 9, 10, 15, 7],
-        "star_cols": [1, 5, 13, 6, 7],
-        "nebula_cols": [1, 1, 5],
-        "ui_accent": 10,
-        "ui_dim": 13,
+        "name": "GARGANTUA",
+        "colors": GARGANTUA_COLORS,
+        "disk_ramp": [0, 1, 2, 3, 5, 6, 7, 13, 8, 9],
+        "cool_ramp": [0, 5, 7, 13, 8, 9],
+        "photon_inner": 11,
+        "photon_outer": 9,
+        "particle_hot": [4, 5, 6, 7, 8, 9],
+        "star_cols": [10, 14, 12, 15, 9],
+        "nebula_cols": [1, 1, 10],
+        "ui_accent": 6,
+        "ui_dim": 14,
     },
     {
         "id": "gemini",
@@ -109,19 +109,19 @@ PALETTES: list[dict] = [
         "ui_dim": 14,
     },
     {
-        "id": "gargantua",
+        "id": "pyxel_std",
         "key_label": "3",
-        "name": "GARGANTUA",
-        "colors": GARGANTUA_COLORS,
-        "disk_ramp": [0, 1, 2, 3, 5, 6, 7, 13, 8, 9],
-        "cool_ramp": [0, 5, 7, 13, 8, 9],
-        "photon_inner": 11,
-        "photon_outer": 9,
-        "particle_hot": [4, 5, 6, 7, 8, 9],
-        "star_cols": [10, 14, 12, 15, 9],
-        "nebula_cols": [1, 1, 10],
-        "ui_accent": 6,
-        "ui_dim": 14,
+        "name": "PYXEL STANDARD",
+        "colors": PYXEL_STD_COLORS,
+        "disk_ramp": [0, 1, 2, 4, 4, 9, 10, 15, 7],
+        "cool_ramp": [0, 4, 9, 15, 15, 7],
+        "photon_inner": 13,
+        "photon_outer": 7,
+        "particle_hot": [4, 9, 10, 15, 7],
+        "star_cols": [1, 5, 13, 6, 7],
+        "nebula_cols": [1, 1, 5],
+        "ui_accent": 10,
+        "ui_dim": 13,
     },
 ]
 

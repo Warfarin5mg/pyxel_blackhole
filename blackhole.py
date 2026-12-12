@@ -9,7 +9,7 @@ Pyxel 3.0 の 3D API（pyxel.cube）を用い、現代的なブラックホー�
   - 重力レンズでブラックホールの裏側が上下2重アーチ（一次像・二次像）へ湾曲する降着円盤
   - ケプラー差動回転と粘性摩擦により高温発光しながら渦巻き落下する3D粒子群
   - 点質量重力レンズで歪み迂回する全天星空（1×1 / 2×2 混在）と天の川・微かな星雲点描
-  - 3つのカラーパレット切替（Pyxel標準 / Geminiオススメ / ガルガンチュア）
+  - 3つのカラーパレット切替（ガルガンチュア / Geminiオススメ / Pyxel標準）
 
 操作方法:
   - マウス左ドラッグ    : カメラを360度自由に回転（仰角・水平角）
@@ -17,7 +17,7 @@ Pyxel 3.0 の 3D API（pyxel.cube）を用い、現代的なブラックホー�
   - ← / →              : カメラ水平回転
   - PageUp / PageDown   : カメラ仰角（ピッチ）操作
   - Q / E               : カメラロール回転（傾き）
-  - 1 / 2 / 3（または P）: パレット切替（Pyxel標準 / Geminiオススメ / ガルガンチュア）
+  - 1 / 2 / 3（または P）: パレット切替（ガルガンチュア / Geminiオススメ / Pyxel標準）
   - T                   : 摩擦発光粒子の表示 ON/OFF
   - N                   : 天の川・微かな星雲の表示 ON/OFF
   - O                   : カメラ自動公転 ON/OFF
@@ -220,7 +220,7 @@ class BlackHoleScene(Node):
     def __init__(self) -> None:
         super().__init__()
 
-        self.pal_idx = 2  # 初回はガルガンチュアから表示（1/2/3 で即切替）
+        self.pal_idx = 0  # 初回はガルガンチュアから表示（1/2/3 で即切替）
         self.pal = apply_palette(self.pal_idx)
 
         self.camera = Camera()
@@ -1004,7 +1004,7 @@ class BlackHoleApp:
         pyxel.init(
             SCREEN_W,
             SCREEN_H,
-            title="BLACK HOLE 3D VISUALIZER (pyxel.cube)",
+            title="Pyxel Blackhole Viewer",
             fps=FPS,
             display_scale=DISPLAY_SCALE,
             quit_key=pyxel.KEY_ESCAPE,

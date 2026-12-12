@@ -1,4 +1,4 @@
-# Black Hole 3D Visualizer (`pyxel.cube`)
+# Pyxel Blackhole Viewer
 
 A real-time pseudo-3D black hole visualizer built with **Pyxel 3.0's `pyxel.cube` 3D API**, featuring gravitational lensing, a swirling accretion disk, glowing infalling particles, and a lensed starry sky with the Milky Way.
 
@@ -11,8 +11,8 @@ Pyxel 3.0 の 3D API（`pyxel.cube`）を使い、ブラックホール（事象
 
 ## Play in Browser / ブラウザで遊ぶ
 
-After pushing this repository to GitHub (`Warfarin5mg/pyxel_blackhole`), you can run it directly in a browser via Pyxel Web Launcher:  
-GitHub (`Warfarin5mg/pyxel_blackhole`) に公開後は、Pyxel Web Launcher からブラウザ上で直接実行できます：
+You can run it directly in a browser via Pyxel Web Launcher:  
+Pyxel Web Launcher からブラウザ上でそのまま実行できます：
 
 - https://kitao.github.io/pyxel/wasm/launcher/?play=Warfarin5mg.pyxel_blackhole.blackhole
 
@@ -60,19 +60,19 @@ pyxel play blackhole.pyxapp
 
 ## Color Palettes / 3つのカラーパレット
 
-1. **`[1] PYXEL STANDARD`**: Retro look using Pyxel's default 16 colors unmodified / Pyxel 標準 16 色をそのまま使ったレトロ表現
+1. **`[1] GARGANTUA`**: Cinematic white-based palette with slate gray and pale champagne highlights / スレートグレー・淡いシャンパン・ミルキーホワイト〜純白による映画的 16 色
 2. **`[2] M87 BLAZE`**: 16-color blackbody-inspired blaze from deep crimson to scorching orange and gold / 深紅・灼熱オレンジ・黄金・白系フォトンリングによる黒体放射 16 色
-3. **`[3] GARGANTUA`**: Cinematic white-based palette with slate gray and pale champagne highlights / スレートグレー・淡いシャンパン・ミルキーホワイト〜純白による映画的 16 色
+3. **`[3] PYXEL STANDARD`**: Retro look using Pyxel's default 16 colors unmodified / Pyxel 標準 16 色をそのまま使ったレトロ表現
 
 ---
 
 ## Credits & Development / クレジット・開発経緯
 
 - **Concept, Direction & Customization**: Warfarin5mg
-- **Implementation (Code)**: Gemini (Google)
+- **Implementation (Code)**: Gemini 4 Neon Extra High
 
-The visual concept, physical/artistic direction, and palette adjustments were designed by **Warfarin5mg**, and the source code was implemented by **Gemini**.  
-本作は **Warfarin5mg** がビジュアルのアイデア・演出方針・調整指示を行い、実際のコーディングを **Gemini** が担当して制作しました。
+The visual concept, physical/artistic direction, and palette adjustments were designed by **Warfarin5mg**, and the source code was implemented by **Gemini 4 Neon Extra High**.  
+本作は **Warfarin5mg** がビジュアルのアイデア・演出方針・調整指示を行い、実際のコーディングを **Gemini 4 Neon Extra High** が担当して制作しました。
 
 ---
 
